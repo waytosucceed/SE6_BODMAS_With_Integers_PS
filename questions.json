@@ -1,0 +1,123 @@
+{
+  "heading": "Math_SE6_Bodmas With Integers",
+  "topics": [
+    {
+      "heading": "Bodmas With Integers",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Sign on simplification is _____ (of the following image)."],
+    "options": [
+      { "text": "positive" },
+      { "text": "negative" },
+      { "text": "zero" },
+      { "text": "Information is insufficient" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.jpg"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Simplify: (-9)+(+5)-(-3)."],
+    "options": [
+      { "text": "+6" },
+      { "text": "-1" },
+      { "text": "+1" },
+      { "text": "-6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Solve : (-12) × (-3)"],
+    "options": [
+      { "text": "-32" },
+      { "text": "+32" },
+      { "text": "-36" },
+      { "text": "+36" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["(-45) ÷ (-5) = __"],
+    "options": [
+      { "text": "-9" },
+      { "text": "+9" },
+      { "text": "-50" },
+      { "text": "+50" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Simplify : [(-8) × (+5)] ÷ (-10)"],
+    "options": [
+      { "text": "-40" },
+      { "text": "+40" },
+      { "text": "+10" },
+      { "text": "+4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following options has the same value as: [(-9) × (-10)] ÷ (-2)"],
+    "options": [
+      { "text": "[7 - (-2)] × (+3)" },
+      { "text": "[(-12) - (-4)] × (-7)" },
+      { "text": "[19 - (-8)] × (-2)" },
+      { "text": "[13 - (-2)] × (-3)" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Value of [(42-(-4)) ÷ (-2)] × (-9) is:"],
+    "options": [
+      { "text": "-203" },
+      { "text": "+207" },
+      { "text": "+209" },
+      { "text": "-211" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Evaluate: [40 − {18 ÷ (6 − 3) × 2} + 7]"],
+    "options": [
+      { "text": "33" },
+      { "text": "35" },
+      { "text": "37" },
+      { "text": "39" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Find the result: {24 + [16 ÷ (8 − 4)] × 5} − 13"],
+    "options": [
+      { "text": "-31" },
+      { "text": "30" },
+      { "text": "31" },
+      { "text": "32" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Simplify: [28 − (11 + (−7))] − [(−6) − (−9)]"],
+    "options": [
+      { "text": "21" },
+      { "text": "20" },
+      { "text": "19" },
+      { "text": "-21" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
